@@ -1,0 +1,7 @@
+# Dependencias para ejecutar los notebooks del repositorio
+numpy>=2.0
+matplotlib>=3.8
+jupyter>=1.0
+ipykernel>=6.0
+nbformat>=5.10
+nbconvert>=7.16
