@@ -1,9 +1,11 @@
 # Metaheurísticas — notebooks de estudio
+Este trabajo fue elaborado y estudiado en conjunto por los siguientes integrantes.
 
-Colección de notebooks pedagógicos sobre algoritmos de optimización exactos, heurísticos y metaheurísticos. El objetivo del repositorio es estudiar los conceptos, ejecutar ejemplos pequeños y comparar cómo cambia el comportamiento de cada algoritmo según sus parámetros.
-
-Los notebooks están pensados para ser leídos en orden, pero cada uno también funciona de manera independiente.
-
+# Integrantes:
+- Gianella Belén Catalán Canales
+- Vicente Andrés Hernández Olea
+- Daniella Rosa Catalina Lecanda Garnham
+- Angella Javiera Sánchez Lopéz
 ## Contenido
 
 | Nº | Notebook | Método | Tipo | Idea central |
@@ -61,23 +63,4 @@ jupyter lab
 4. `03_ant_colony_optimization.ipynb`, para ver otra estrategia poblacional basada en construcción de soluciones.
 5. `01_branch_and_x.ipynb`, para contrastar metaheurísticas con un método exacto.
 
-## Cómo actualizar el repositorio
 
-Después de modificar notebooks o archivos:
-
-```bash
-git status
-git add .
-git commit -m "Actualiza notebooks de metaheuristicas"
-git push
-```
-
-## Archivos importantes
-
-- `.gitignore`: evita subir cachés, checkpoints de Jupyter y entornos virtuales.
-- `requirements.txt`: lista las librerías necesarias para ejecutar los notebooks.
-- `common.py`: archivo opcional para utilidades compartidas si quieren ampliar el proyecto.
-
-## Nota para el curso
-
-Este repositorio está pensado como material de estudio. No busca ocultar los mecanismos detrás de librerías externas: la idea es que el código sea legible, modificable y defendible en preguntas sobre parámetros, sensibilidad, vecindarios, K-OPT, óptimos locales y comparación entre algoritmos.
